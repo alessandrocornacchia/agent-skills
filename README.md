@@ -4,6 +4,7 @@ Reusable agent instructions for writing and revising research papers:
 
 - [adapting-papers-to-audiences](skills/adapting-papers-to-audiences/SKILL.md) develops editorial judgment about framing, emphasis, structure, and explanatory depth from author revisions and reviewer objections. It includes a CoNEXT and networking-systems audience lens.
 - [revising-systems-papers](skills/revising-systems-papers/SKILL.md) combines source-grounded argument construction with separate reviews of structure, prose and flow, and the final manuscript.
+- [arxiv-submission](skills/arxiv-submission/SKILL.md) packages LaTeX source for arXiv and guides the submission. Its script keeps exactly the files TeX reads, strips comments and inline-note macros, freezes `minted` with a vendored `minted.sty` so arXiv needs no shell escape, and test-builds the bundle as arXiv would. Adapted from [Kalaris Labs](https://github.com/KalarisLabs/research-agent-skills) (MIT).
 
 ## Install
 
